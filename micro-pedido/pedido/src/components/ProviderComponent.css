@@ -1,0 +1,47 @@
+.container {
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.container h1 {
+  text-align: center;
+  color: #1f2937;
+  margin-bottom: 24px;
+  font-size: 2rem;
+}
+
+.container p {
+  color: #666;
+  text-align: center;
+}
+
+.card {
+  background: #eef6ff;
+  border: 1px solid#D7e8ff;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card h3 {
+  color: #222;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.card p {
+  color: #666;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.card + .card {
+  margin-top: 15px;
+}
